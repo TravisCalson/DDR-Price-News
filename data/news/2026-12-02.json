@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "items": [
+    {
+      "id": "2026-12-02-news-0",
+      "vendor": "Other",
+      "tags": [],
+      "title": "Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q26, Driven by Additional Orders from North American CSPs, Says TrendForce",
+      "summary": "Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q26, Driven by Additional Orders from North American CSPs, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+      "source_name": "TrendForce",
+      "published_date": "2026-12-02",
+      "impact": "other",
+      "importance": "medium"
+    },
+    {
+      "id": "2026-12-02-news-1",
+      "vendor": "Other",
+      "tags": [],
+      "title": "MLCC Contract Prices Set to Continue Rising in 1Q27 as Consumer Orders Decline and AI Supply Shortages Widen, Says TrendForce",
+      "summary": "MLCC Contract Prices Set to Continue Rising in 1Q27 as Consumer Orders Decline and AI Supply Shortages Widen, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261130-13330.html",
+      "source_name": "TrendForce",
+      "published_date": "2026-12-02",
+      "impact": "other",
+      "importance": "medium"
+    },
+    {
+      "id": "2026-12-02-news-2",
+      "vendor": "Other",
+      "tags": [],
+      "title": "Limited Demand Visibility and Growing Supply Chain Caution Heighten Risk of DRAM Contract Price Declines in 2028, Says TrendForce",
+      "summary": "Limited Demand Visibility and Growing Supply Chain Caution Heighten Risk of DRAM Contract Price Declines in 2028, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html",
+      "source_name": "TrendForce",
+      "published_date": "2026-12-02",
+      "impact": "other",
+      "importance": "medium"
+    },
+    {
+      "id": "2026-12-02-news-3",
+      "vendor": "Other",
+      "tags": [],
+      "title": "Cuts to Chinese CSP Demand Weigh on Price Outlook, Slowing Memory Industry Revenue Growth in 2027, Says TrendForce",
+      "summary": "Cuts to Chinese CSP Demand Weigh on Price Outlook, Slowing Memory Industry Revenue Growth in 2027, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261125-13321.html",
+      "source_name": "TrendForce",
+      "published_date": "2026-12-02",
+      "impact": "other",
+      "importance": "low"
+    },
+    {
+      "id": "2026-12-02-news-4",
+      "vendor": "Other",
+      "tags": [],
+      "title": "DDR4 16Gb 3200",
+      "summary": "DDR4 16Gb 3200",
+      "url": null,
+      "source_name": "ChinaFlashMarket",
+      "published_date": "2026-12-02",
+      "impact": "other",
+      "importance": "low"
+    },
+    {
+      "id": "2026-12-02-news-5",
+      "vendor": "Other",
+      "tags": [],
+      "title": "DDR4 8Gb 3200",
+      "summary": "DDR4 8Gb 3200",
+      "url": null,
+      "source_name": "ChinaFlashMarket",
+      "published_date": "2026-12-02",
+      "impact": "other",
+      "importance": "low"
+    },
+    {
+      "id": "2026-12-02-news-6",
+      "vendor": "Other",
+      "tags": [],
+      "title": "DDR5 24Gb Major",
+      "summary": "DDR5 24Gb Major",
+      "url": null,
+      "source_name": "ChinaFlashMarket",
+      "published_date": "2026-12-02",
+      "impact": "other",
+      "importance": "low"
+    },
+    {
+      "id": "2026-12-02-news-7",
+      "vendor": "Other",
+      "tags": [],
+      "title": "DDR5 16Gb Major",
+      "summary": "DDR5 16Gb Major",
+      "url": null,
+      "source_name": "ChinaFlashMarket",
+      "published_date": "2026-12-02",
+      "impact": "other",
+      "importance": "low"
+    },
+    {
+      "id": "2026-12-02-news-8",
+      "vendor": "Other",
+      "tags": [],
+      "title": "DDR5 16Gb eTT",
+      "summary": "DDR5 16Gb eTT",
+      "url": null,
+      "source_name": "ChinaFlashMarket",
+      "published_date": "2026-12-02",
+      "impact": "other",
+      "importance": "low"
+    },
+    {
+      "id": "2026-12-02-news-9",
+      "vendor": "Other",
+      "tags": [],
+      "title": "DDR5 RDIMM 32GB",
+      "summary": "DDR5 RDIMM 32GB",
+      "url": null,
+      "source_name": "ChinaFlashMarket",
+      "published_date": "2026-12-02",
+      "impact": "other",
+      "importance": "low"
+    },
+    {
+      "id": "2026-12-02-news-10",
+      "vendor": "Other",
+      "tags": [],
+      "title": "DDR5 RDIMM 64GB",
+      "summary": "DDR5 RDIMM 64GB",
+      "url": null,
+      "source_name": "ChinaFlashMarket",
+      "published_date": "2026-12-02",
+      "impact": "other",
+      "importance": "low"
+    },
+    {
+      "id": "2026-12-02-news-11",
+      "vendor": "Other",
+      "tags": [],
+      "title": "DDR5 RDIMM 96GB",
+      "summary": "DDR5 RDIMM 96GB",
+      "url": null,
+      "source_name": "ChinaFlashMarket",
+      "published_date": "2026-12-02",
+      "impact": "other",
+      "importance": "low"
+    }
+  ]
+}
