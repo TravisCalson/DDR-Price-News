@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "price": {
     "schema_version": 1,
-    "date": "2026-12-07",
-    "generated_at": "2026-12-07T09:58:49.568505Z",
+    "date": "2026-12-08",
+    "generated_at": "2026-12-08T11:56:20.238024Z",
     "currency_note": "USD unless currency field says otherwise",
     "granules": [
       {
@@ -178,17 +178,12 @@
       {
         "name": "TrendForce",
         "url": "https://www.trendforce.com/presscenter/news/20261202-13336.html",
-        "retrieved_at": "2026-12-07"
+        "retrieved_at": "2026-12-08"
       },
       {
         "name": "TrendForce",
         "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
-        "retrieved_at": "2026-12-07"
-      },
-      {
-        "name": "TrendForce",
-        "url": "https://www.trendforce.com/presscenter/news/20261130-13330.html",
-        "retrieved_at": "2026-12-07"
+        "retrieved_at": "2026-12-08"
       }
     ],
     "data_quality": "partial",
@@ -196,10 +191,10 @@
   },
   "briefing": {
     "schema_version": 1,
-    "date": "2026-12-07",
-    "title": "DDR早报 2026-12-07",
-    "summary": "爬虫版早报：采集到 1/8 个价格点，13 条行业动态。",
-    "body_markdown": "## 价格面\n\n今日从公开渠道采集到 1/8 个规格的价格数据。\n\n## 供给面\n\n暂无自动分析（爬虫版仅采集原始数据）。\n\n## 厂商动态\n\n- Global Top Five NAND Flash Suppliers’ Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce\n- Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q26, Driven by Additional Orders from North American CSPs, Says TrendForce\n- MLCC Contract Prices Set to Continue Rising in 1Q27 as Consumer Orders Decline and AI Supply Shortages Widen, Says TrendForce\n- \n- \n\n## 关注点\n\n- 价格数据来源于公开渠道，可能存在延迟\n- 建议交叉验证 TrendForce、DRAMeXchange 等专业渠道报价",
+    "date": "2026-12-08",
+    "title": "DDR早报 2026-12-08",
+    "summary": "爬虫版早报：采集到 1/8 个价格点，12 条行业动态。",
+    "body_markdown": "## 价格面\n\n今日从公开渠道采集到 1/8 个规格的价格数据。\n\n## 供给面\n\n暂无自动分析（爬虫版仅采集原始数据）。\n\n## 厂商动态\n\n- Global Top Five NAND Flash Suppliers’ Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce\n- Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q26, Driven by Additional Orders from North American CSPs, Says TrendForce\n- \n- \n- \n\n## 关注点\n\n- 价格数据来源于公开渠道，可能存在延迟\n- 建议交叉验证 TrendForce、DRAMeXchange 等专业渠道报价",
     "price_overview_markdown": "今日采集价格 1/8 个规格。",
     "supply_demand_points": [
       "爬虫版暂不提供供需分析"
@@ -208,158 +203,158 @@
     "watch_items": [
       "Global Top Five NAND Flash Suppliers’ Combined Rev",
       "Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q",
-      "MLCC Contract Prices Set to Continue Rising in 1Q2"
+      ""
     ],
     "bullish_points": [],
     "bearish_points": [],
     "confidence": "low",
-    "generated_at": "2026-12-07T09:58:49.568595Z"
+    "generated_at": "2026-12-08T11:56:20.238087Z"
   },
   "news": {
     "schema_version": 1,
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "items": [
       {
-        "id": "2026-12-07-news-0",
+        "id": "2026-12-08-news-0",
         "vendor": "Other",
         "tags": [],
         "title": "Global Top Five NAND Flash Suppliers’ Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce",
         "summary": "Global Top Five NAND Flash Suppliers’ Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce",
         "url": "https://www.trendforce.com/presscenter/news/20261202-13336.html",
         "source_name": "TrendForce",
-        "published_date": "2026-12-07",
+        "published_date": "2026-12-08",
         "impact": "other",
         "importance": "medium"
       },
       {
-        "id": "2026-12-07-news-1",
+        "id": "2026-12-08-news-1",
         "vendor": "Other",
         "tags": [],
         "title": "Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q26, Driven by Additional Orders from North American CSPs, Says TrendForce",
         "summary": "Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q26, Driven by Additional Orders from North American CSPs, Says TrendForce",
         "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
         "source_name": "TrendForce",
-        "published_date": "2026-12-07",
+        "published_date": "2026-12-08",
         "impact": "other",
         "importance": "medium"
       },
       {
-        "id": "2026-12-07-news-2",
-        "vendor": "Other",
-        "tags": [],
-        "title": "MLCC Contract Prices Set to Continue Rising in 1Q27 as Consumer Orders Decline and AI Supply Shortages Widen, Says TrendForce",
-        "summary": "MLCC Contract Prices Set to Continue Rising in 1Q27 as Consumer Orders Decline and AI Supply Shortages Widen, Says TrendForce",
-        "url": "https://www.trendforce.com/presscenter/news/20261130-13330.html",
-        "source_name": "TrendForce",
-        "published_date": "2026-12-07",
-        "impact": "other",
-        "importance": "medium"
-      },
-      {
-        "id": "2026-12-07-news-3",
+        "id": "2026-12-08-news-2",
         "vendor": "Other",
         "tags": [],
         "title": "DDR4 16Gb 3200",
         "summary": "DDR4 16Gb 3200",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-07",
+        "published_date": "2026-12-08",
         "impact": "other",
-        "importance": "low"
+        "importance": "medium"
       },
       {
-        "id": "2026-12-07-news-4",
+        "id": "2026-12-08-news-3",
         "vendor": "Other",
         "tags": [],
         "title": "DDR4 8Gb 3200",
         "summary": "DDR4 8Gb 3200",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-07",
+        "published_date": "2026-12-08",
         "impact": "other",
         "importance": "low"
       },
       {
-        "id": "2026-12-07-news-5",
+        "id": "2026-12-08-news-4",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 24Gb Major",
         "summary": "DDR5 24Gb Major",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-07",
+        "published_date": "2026-12-08",
         "impact": "other",
         "importance": "low"
       },
       {
-        "id": "2026-12-07-news-6",
+        "id": "2026-12-08-news-5",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 16Gb Major",
         "summary": "DDR5 16Gb Major",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-07",
+        "published_date": "2026-12-08",
         "impact": "other",
         "importance": "low"
       },
       {
-        "id": "2026-12-07-news-7",
+        "id": "2026-12-08-news-6",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 16Gb eTT",
         "summary": "DDR5 16Gb eTT",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-07",
+        "published_date": "2026-12-08",
         "impact": "other",
         "importance": "low"
       },
       {
-        "id": "2026-12-07-news-8",
+        "id": "2026-12-08-news-7",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 RDIMM 32GB",
         "summary": "DDR5 RDIMM 32GB",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-07",
+        "published_date": "2026-12-08",
         "impact": "other",
         "importance": "low"
       },
       {
-        "id": "2026-12-07-news-9",
+        "id": "2026-12-08-news-8",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 RDIMM 64GB",
         "summary": "DDR5 RDIMM 64GB",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-07",
+        "published_date": "2026-12-08",
         "impact": "other",
         "importance": "low"
       },
       {
-        "id": "2026-12-07-news-10",
+        "id": "2026-12-08-news-9",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 RDIMM 96GB",
         "summary": "DDR5 RDIMM 96GB",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-07",
+        "published_date": "2026-12-08",
         "impact": "other",
         "importance": "low"
       },
       {
-        "id": "2026-12-07-news-11",
+        "id": "2026-12-08-news-10",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 UDIMM 8GB 5600",
         "summary": "DDR5 UDIMM 8GB 5600",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-07",
+        "published_date": "2026-12-08",
+        "impact": "other",
+        "importance": "low"
+      },
+      {
+        "id": "2026-12-08-news-11",
+        "vendor": "Other",
+        "tags": [],
+        "title": "DDR5 UDIMM 8GB 6000",
+        "summary": "DDR5 UDIMM 8GB 6000",
+        "url": null,
+        "source_name": "ChinaFlashMarket",
+        "published_date": "2026-12-08",
         "impact": "other",
         "importance": "low"
       }
