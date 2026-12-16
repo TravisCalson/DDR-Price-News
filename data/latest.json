@@ -3,7 +3,7 @@
   "price": {
     "schema_version": 1,
     "date": "2026-12-16",
-    "generated_at": "2026-12-15T20:26:45.312199Z",
+    "generated_at": "2026-12-16T12:34:21.465044Z",
     "currency_note": "USD unless currency field says otherwise",
     "granules": [
       {
@@ -208,7 +208,7 @@
     "bullish_points": [],
     "bearish_points": [],
     "confidence": "low",
-    "generated_at": "2026-12-15T20:26:45.312262Z"
+    "generated_at": "2026-12-16T12:34:21.465103Z"
   },
   "news": {
     "schema_version": 1,
@@ -242,8 +242,8 @@
         "id": "2026-12-16-news-2",
         "vendor": "Other",
         "tags": [],
-        "title": "CFM：本月服务器32GB/64GB DDR5 RDIMM跟随原厂合约价小涨，但现货价格出现较大幅度回落！",
-        "summary": "CFM：本月服务器32GB/64GB DDR5 RDIMM跟随原厂合约价小涨，但现货价格出现较大幅度回落！",
+        "title": "DDR4 16Gb 3200",
+        "summary": "DDR4 16Gb 3200",
         "url": null,
         "source_name": "ChinaFlashMarket",
         "published_date": "2026-12-16",
@@ -252,18 +252,6 @@
       },
       {
         "id": "2026-12-16-news-3",
-        "vendor": "Other",
-        "tags": [],
-        "title": "DDR4 16Gb 3200",
-        "summary": "DDR4 16Gb 3200",
-        "url": null,
-        "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-16",
-        "impact": "other",
-        "importance": "low"
-      },
-      {
-        "id": "2026-12-16-news-4",
         "vendor": "Other",
         "tags": [],
         "title": "DDR4 8Gb 3200",
@@ -275,7 +263,7 @@
         "importance": "low"
       },
       {
-        "id": "2026-12-16-news-5",
+        "id": "2026-12-16-news-4",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 24Gb Major",
@@ -287,7 +275,7 @@
         "importance": "low"
       },
       {
-        "id": "2026-12-16-news-6",
+        "id": "2026-12-16-news-5",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 16Gb Major",
@@ -299,7 +287,7 @@
         "importance": "low"
       },
       {
-        "id": "2026-12-16-news-7",
+        "id": "2026-12-16-news-6",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 16Gb eTT",
@@ -311,7 +299,7 @@
         "importance": "low"
       },
       {
-        "id": "2026-12-16-news-8",
+        "id": "2026-12-16-news-7",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 RDIMM 32GB",
@@ -323,7 +311,7 @@
         "importance": "low"
       },
       {
-        "id": "2026-12-16-news-9",
+        "id": "2026-12-16-news-8",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 RDIMM 64GB",
@@ -335,7 +323,7 @@
         "importance": "low"
       },
       {
-        "id": "2026-12-16-news-10",
+        "id": "2026-12-16-news-9",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 RDIMM 96GB",
@@ -347,11 +335,23 @@
         "importance": "low"
       },
       {
-        "id": "2026-12-16-news-11",
+        "id": "2026-12-16-news-10",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 UDIMM 8GB 5600",
         "summary": "DDR5 UDIMM 8GB 5600",
+        "url": null,
+        "source_name": "ChinaFlashMarket",
+        "published_date": "2026-12-16",
+        "impact": "other",
+        "importance": "low"
+      },
+      {
+        "id": "2026-12-16-news-11",
+        "vendor": "Other",
+        "tags": [],
+        "title": "DDR5 UDIMM 8GB 6000",
+        "summary": "DDR5 UDIMM 8GB 6000",
         "url": null,
         "source_name": "ChinaFlashMarket",
         "published_date": "2026-12-16",

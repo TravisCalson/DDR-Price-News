@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-15T20:26:45.312199Z",
+  "updated": "2026-12-16T12:34:21.465044Z",
   "series_meta": {
     "ddr4_8gbit": {
       "label": "DDR4 8Gb",
@@ -3895,16 +3895,9 @@
     {
       "date": "2026-12-16",
       "vendor": "Other",
-      "title": "CFM：本月服务器32GB/64GB DDR5 RDIMM跟随原厂合约价小涨，但现货价格出现较大幅度回落！",
-      "url": null,
-      "importance": "medium"
-    },
-    {
-      "date": "2026-12-16",
-      "vendor": "Other",
       "title": "DDR4 16Gb 3200",
       "url": null,
-      "importance": "low"
+      "importance": "medium"
     },
     {
       "date": "2026-12-16",
@@ -3959,6 +3952,13 @@
       "date": "2026-12-16",
       "vendor": "Other",
       "title": "DDR5 UDIMM 8GB 5600",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-16",
+      "vendor": "Other",
+      "title": "DDR5 UDIMM 8GB 6000",
       "url": null,
       "importance": "low"
     },
