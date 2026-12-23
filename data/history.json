@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22T07:38:56.354393Z",
+  "updated": "2026-12-23T07:24:40.396802Z",
   "series_meta": {
     "ddr4_8gbit": {
       "label": "DDR4 8Gb",
@@ -382,6 +382,10 @@
       {
         "d": "2026-12-22",
         "p": null
+      },
+      {
+        "d": "2026-12-23",
+        "p": null
       }
     ],
     "ddr4_16gbit": [
@@ -711,6 +715,10 @@
       },
       {
         "d": "2026-12-22",
+        "p": null
+      },
+      {
+        "d": "2026-12-23",
         "p": null
       }
     ],
@@ -1042,6 +1050,10 @@
       {
         "d": "2026-12-22",
         "p": null
+      },
+      {
+        "d": "2026-12-23",
+        "p": null
       }
     ],
     "ddr5_16gbit": [
@@ -1371,6 +1383,10 @@
       },
       {
         "d": "2026-12-22",
+        "p": 5.0
+      },
+      {
+        "d": "2026-12-23",
         "p": 5.0
       }
     ],
@@ -1702,6 +1718,10 @@
       {
         "d": "2026-12-22",
         "p": null
+      },
+      {
+        "d": "2026-12-23",
+        "p": null
       }
     ],
     "ddr5_udimm_16gb": [
@@ -2031,6 +2051,10 @@
       },
       {
         "d": "2026-12-22",
+        "p": null
+      },
+      {
+        "d": "2026-12-23",
         "p": null
       }
     ],
@@ -2362,6 +2386,10 @@
       {
         "d": "2026-12-22",
         "p": null
+      },
+      {
+        "d": "2026-12-23",
+        "p": null
       }
     ],
     "ddr5_rdimm_64gb": [
@@ -2691,6 +2719,10 @@
       },
       {
         "d": "2026-12-22",
+        "p": null
+      },
+      {
+        "d": "2026-12-23",
         "p": null
       }
     ],
@@ -3022,6 +3054,10 @@
       {
         "d": "2026-12-22",
         "p": null
+      },
+      {
+        "d": "2026-12-23",
+        "p": null
       }
     ],
     "ddr5_8gbit_contract": [
@@ -3352,10 +3388,24 @@
       {
         "d": "2026-12-22",
         "p": null
+      },
+      {
+        "d": "2026-12-23",
+        "p": null
       }
     ]
   },
   "briefings_index": [
+    {
+      "date": "2026-12-23",
+      "title": "DDR早报 2026-12-23",
+      "summary": "爬虫版早报：采集到 1/8 个价格点，11 条行业动态。",
+      "watch_items": [
+        "Global Smartphone Production Falls 19.9% YoY in 3Q",
+        "",
+        ""
+      ]
+    },
     {
       "date": "2026-12-22",
       "title": "DDR早报 2026-12-22",
@@ -4178,6 +4228,83 @@
     }
   ],
   "news_index": [
+    {
+      "date": "2026-12-23",
+      "vendor": "Other",
+      "title": "Global Smartphone Production Falls 19.9% YoY in 3Q26 Amid Soaring Memory Prices, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261217-13359.html",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-23",
+      "vendor": "Other",
+      "title": "DDR4 16Gb 3200",
+      "url": null,
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-23",
+      "vendor": "Other",
+      "title": "DDR4 8Gb 3200",
+      "url": null,
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-23",
+      "vendor": "Other",
+      "title": "DDR5 24Gb Major",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-23",
+      "vendor": "Other",
+      "title": "DDR5 16Gb Major",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-23",
+      "vendor": "Other",
+      "title": "DDR5 16Gb eTT",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-23",
+      "vendor": "Other",
+      "title": "DDR5 RDIMM 32GB",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-23",
+      "vendor": "Other",
+      "title": "DDR5 RDIMM 64GB",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-23",
+      "vendor": "Other",
+      "title": "DDR5 RDIMM 96GB",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-23",
+      "vendor": "Other",
+      "title": "DDR5 UDIMM 8GB 5600",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-23",
+      "vendor": "Other",
+      "title": "DDR5 UDIMM 8GB 6000",
+      "url": null,
+      "importance": "low"
+    },
     {
       "date": "2026-12-22",
       "vendor": "Other",
