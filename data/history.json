@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29T08:28:42.626931Z",
+  "updated": "2026-12-30T08:03:08.480670Z",
   "series_meta": {
     "ddr4_8gbit": {
       "label": "DDR4 8Gb",
@@ -410,6 +410,10 @@
       {
         "d": "2026-12-29",
         "p": null
+      },
+      {
+        "d": "2026-12-30",
+        "p": null
       }
     ],
     "ddr4_16gbit": [
@@ -767,6 +771,10 @@
       },
       {
         "d": "2026-12-29",
+        "p": null
+      },
+      {
+        "d": "2026-12-30",
         "p": null
       }
     ],
@@ -1126,6 +1134,10 @@
       {
         "d": "2026-12-29",
         "p": null
+      },
+      {
+        "d": "2026-12-30",
+        "p": null
       }
     ],
     "ddr5_16gbit": [
@@ -1483,6 +1495,10 @@
       },
       {
         "d": "2026-12-29",
+        "p": 5.0
+      },
+      {
+        "d": "2026-12-30",
         "p": 5.0
       }
     ],
@@ -1842,6 +1858,10 @@
       {
         "d": "2026-12-29",
         "p": null
+      },
+      {
+        "d": "2026-12-30",
+        "p": null
       }
     ],
     "ddr5_udimm_16gb": [
@@ -2199,6 +2219,10 @@
       },
       {
         "d": "2026-12-29",
+        "p": null
+      },
+      {
+        "d": "2026-12-30",
         "p": null
       }
     ],
@@ -2558,6 +2582,10 @@
       {
         "d": "2026-12-29",
         "p": null
+      },
+      {
+        "d": "2026-12-30",
+        "p": null
       }
     ],
     "ddr5_rdimm_64gb": [
@@ -2915,6 +2943,10 @@
       },
       {
         "d": "2026-12-29",
+        "p": null
+      },
+      {
+        "d": "2026-12-30",
         "p": null
       }
     ],
@@ -3274,6 +3306,10 @@
       {
         "d": "2026-12-29",
         "p": null
+      },
+      {
+        "d": "2026-12-30",
+        "p": null
       }
     ],
     "ddr5_8gbit_contract": [
@@ -3632,10 +3668,24 @@
       {
         "d": "2026-12-29",
         "p": null
+      },
+      {
+        "d": "2026-12-30",
+        "p": null
       }
     ]
   },
   "briefings_index": [
+    {
+      "date": "2026-12-30",
+      "title": "DDR早报 2026-12-30",
+      "summary": "爬虫版早报：采集到 1/8 个价格点，13 条行业动态。",
+      "watch_items": [
+        "MLCC Contract Pricing Diverges in 1Q27 as Falling ",
+        "DRAM Contract Price Increases to Moderate in 1Q27;",
+        "Samsung Poised to Reclaim HBM Revenue Leadership i"
+      ]
+    },
     {
       "date": "2026-12-29",
       "title": "DDR早报 2026-12-29",
@@ -4528,6 +4578,90 @@
     }
   ],
   "news_index": [
+    {
+      "date": "2026-12-30",
+      "vendor": "Other",
+      "title": "MLCC Contract Pricing Diverges in 1Q27 as Falling Consumer-Grade Spot Prices Signal Downside Risks, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-30",
+      "vendor": "Other",
+      "title": "DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-30",
+      "vendor": "Samsung",
+      "title": "Samsung Poised to Reclaim HBM Revenue Leadership in 2027 as Suppliers Expand Capacity and Accelerate Product Transitions, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
+      "importance": "medium"
+    },
+    {
+      "date": "2026-12-30",
+      "vendor": "Other",
+      "title": "DDR4 16Gb 3200",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-30",
+      "vendor": "Other",
+      "title": "DDR4 8Gb 3200",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-30",
+      "vendor": "Other",
+      "title": "DDR5 24Gb Major",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-30",
+      "vendor": "Other",
+      "title": "DDR5 16Gb Major",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-30",
+      "vendor": "Other",
+      "title": "DDR5 16Gb eTT",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-30",
+      "vendor": "Other",
+      "title": "DDR5 RDIMM 32GB",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-30",
+      "vendor": "Other",
+      "title": "DDR5 RDIMM 64GB",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-30",
+      "vendor": "Other",
+      "title": "DDR5 RDIMM 96GB",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2026-12-30",
+      "vendor": "Other",
+      "title": "DDR5 UDIMM 8GB 5600",
+      "url": null,
+      "importance": "low"
+    },
     {
       "date": "2026-12-29",
       "vendor": "Samsung",

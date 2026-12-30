@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "price": {
     "schema_version": 1,
-    "date": "2026-12-29",
-    "generated_at": "2026-12-29T08:28:42.626931Z",
+    "date": "2026-12-30",
+    "generated_at": "2026-12-30T08:03:08.480670Z",
     "currency_note": "USD unless currency field says otherwise",
     "granules": [
       {
@@ -177,8 +177,18 @@
     "sources": [
       {
         "name": "TrendForce",
+        "url": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "name": "TrendForce",
+        "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+        "retrieved_at": "2026-12-30"
+      },
+      {
+        "name": "TrendForce",
         "url": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
-        "retrieved_at": "2026-12-29"
+        "retrieved_at": "2026-12-30"
       }
     ],
     "data_quality": "partial",
@@ -186,158 +196,170 @@
   },
   "briefing": {
     "schema_version": 1,
-    "date": "2026-12-29",
-    "title": "DDR早报 2026-12-29",
-    "summary": "爬虫版早报：采集到 1/8 个价格点，11 条行业动态。",
-    "body_markdown": "## 价格面\n\n今日从公开渠道采集到 1/8 个规格的价格数据。\n\n## 供给面\n\n暂无自动分析（爬虫版仅采集原始数据）。\n\n## 厂商动态\n\n- Samsung Poised to Reclaim HBM Revenue Leadership in 2027 as Suppliers Expand Capacity and Accelerate Product Transitions, Says TrendForce\n- \n- \n- \n- \n\n## 关注点\n\n- 价格数据来源于公开渠道，可能存在延迟\n- 建议交叉验证 TrendForce、DRAMeXchange 等专业渠道报价",
+    "date": "2026-12-30",
+    "title": "DDR早报 2026-12-30",
+    "summary": "爬虫版早报：采集到 1/8 个价格点，13 条行业动态。",
+    "body_markdown": "## 价格面\n\n今日从公开渠道采集到 1/8 个规格的价格数据。\n\n## 供给面\n\n暂无自动分析（爬虫版仅采集原始数据）。\n\n## 厂商动态\n\n- MLCC Contract Pricing Diverges in 1Q27 as Falling Consumer-Grade Spot Prices Signal Downside Risks, Says TrendForce\n- DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand, Says TrendForce\n- Samsung Poised to Reclaim HBM Revenue Leadership in 2027 as Suppliers Expand Capacity and Accelerate Product Transitions, Says TrendForce\n- \n- \n\n## 关注点\n\n- 价格数据来源于公开渠道，可能存在延迟\n- 建议交叉验证 TrendForce、DRAMeXchange 等专业渠道报价",
     "price_overview_markdown": "今日采集价格 1/8 个规格。",
     "supply_demand_points": [
       "爬虫版暂不提供供需分析"
     ],
     "outlook_markdown": null,
     "watch_items": [
-      "Samsung Poised to Reclaim HBM Revenue Leadership i",
-      "",
-      ""
+      "MLCC Contract Pricing Diverges in 1Q27 as Falling ",
+      "DRAM Contract Price Increases to Moderate in 1Q27;",
+      "Samsung Poised to Reclaim HBM Revenue Leadership i"
     ],
     "bullish_points": [],
     "bearish_points": [],
     "confidence": "low",
-    "generated_at": "2026-12-29T08:28:42.626987Z"
+    "generated_at": "2026-12-30T08:03:08.480731Z"
   },
   "news": {
     "schema_version": 1,
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "items": [
       {
-        "id": "2026-12-29-news-0",
+        "id": "2026-12-30-news-0",
+        "vendor": "Other",
+        "tags": [],
+        "title": "MLCC Contract Pricing Diverges in 1Q27 as Falling Consumer-Grade Spot Prices Signal Downside Risks, Says TrendForce",
+        "summary": "MLCC Contract Pricing Diverges in 1Q27 as Falling Consumer-Grade Spot Prices Signal Downside Risks, Says TrendForce",
+        "url": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
+        "source_name": "TrendForce",
+        "published_date": "2026-12-30",
+        "impact": "other",
+        "importance": "medium"
+      },
+      {
+        "id": "2026-12-30-news-1",
+        "vendor": "Other",
+        "tags": [],
+        "title": "DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand, Says TrendForce",
+        "summary": "DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand, Says TrendForce",
+        "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+        "source_name": "TrendForce",
+        "published_date": "2026-12-30",
+        "impact": "other",
+        "importance": "medium"
+      },
+      {
+        "id": "2026-12-30-news-2",
         "vendor": "Samsung",
         "tags": [],
         "title": "Samsung Poised to Reclaim HBM Revenue Leadership in 2027 as Suppliers Expand Capacity and Accelerate Product Transitions, Says TrendForce",
         "summary": "Samsung Poised to Reclaim HBM Revenue Leadership in 2027 as Suppliers Expand Capacity and Accelerate Product Transitions, Says TrendForce",
         "url": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
         "source_name": "TrendForce",
-        "published_date": "2026-12-29",
+        "published_date": "2026-12-30",
         "impact": "other",
         "importance": "medium"
       },
       {
-        "id": "2026-12-29-news-1",
+        "id": "2026-12-30-news-3",
         "vendor": "Other",
         "tags": [],
         "title": "DDR4 16Gb 3200",
         "summary": "DDR4 16Gb 3200",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-29",
+        "published_date": "2026-12-30",
         "impact": "other",
-        "importance": "medium"
+        "importance": "low"
       },
       {
-        "id": "2026-12-29-news-2",
+        "id": "2026-12-30-news-4",
         "vendor": "Other",
         "tags": [],
         "title": "DDR4 8Gb 3200",
         "summary": "DDR4 8Gb 3200",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-29",
+        "published_date": "2026-12-30",
         "impact": "other",
-        "importance": "medium"
+        "importance": "low"
       },
       {
-        "id": "2026-12-29-news-3",
+        "id": "2026-12-30-news-5",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 24Gb Major",
         "summary": "DDR5 24Gb Major",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-29",
+        "published_date": "2026-12-30",
         "impact": "other",
         "importance": "low"
       },
       {
-        "id": "2026-12-29-news-4",
+        "id": "2026-12-30-news-6",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 16Gb Major",
         "summary": "DDR5 16Gb Major",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-29",
+        "published_date": "2026-12-30",
         "impact": "other",
         "importance": "low"
       },
       {
-        "id": "2026-12-29-news-5",
+        "id": "2026-12-30-news-7",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 16Gb eTT",
         "summary": "DDR5 16Gb eTT",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-29",
+        "published_date": "2026-12-30",
         "impact": "other",
         "importance": "low"
       },
       {
-        "id": "2026-12-29-news-6",
+        "id": "2026-12-30-news-8",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 RDIMM 32GB",
         "summary": "DDR5 RDIMM 32GB",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-29",
+        "published_date": "2026-12-30",
         "impact": "other",
         "importance": "low"
       },
       {
-        "id": "2026-12-29-news-7",
+        "id": "2026-12-30-news-9",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 RDIMM 64GB",
         "summary": "DDR5 RDIMM 64GB",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-29",
+        "published_date": "2026-12-30",
         "impact": "other",
         "importance": "low"
       },
       {
-        "id": "2026-12-29-news-8",
+        "id": "2026-12-30-news-10",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 RDIMM 96GB",
         "summary": "DDR5 RDIMM 96GB",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-29",
+        "published_date": "2026-12-30",
         "impact": "other",
         "importance": "low"
       },
       {
-        "id": "2026-12-29-news-9",
+        "id": "2026-12-30-news-11",
         "vendor": "Other",
         "tags": [],
         "title": "DDR5 UDIMM 8GB 5600",
         "summary": "DDR5 UDIMM 8GB 5600",
         "url": null,
         "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-29",
-        "impact": "other",
-        "importance": "low"
-      },
-      {
-        "id": "2026-12-29-news-10",
-        "vendor": "Other",
-        "tags": [],
-        "title": "DDR5 UDIMM 8GB 6000",
-        "summary": "DDR5 UDIMM 8GB 6000",
-        "url": null,
-        "source_name": "ChinaFlashMarket",
-        "published_date": "2026-12-29",
+        "published_date": "2026-12-30",
         "impact": "other",
         "importance": "low"
       }
