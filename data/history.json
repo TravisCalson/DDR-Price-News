@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31T08:03:53.657348Z",
+  "updated": "2027-01-01T08:34:36.540315Z",
   "series_meta": {
     "ddr4_8gbit": {
       "label": "DDR4 8Gb",
@@ -418,6 +418,10 @@
       {
         "d": "2026-12-31",
         "p": null
+      },
+      {
+        "d": "2027-01-01",
+        "p": null
       }
     ],
     "ddr4_16gbit": [
@@ -783,6 +787,10 @@
       },
       {
         "d": "2026-12-31",
+        "p": null
+      },
+      {
+        "d": "2027-01-01",
         "p": null
       }
     ],
@@ -1150,6 +1158,10 @@
       {
         "d": "2026-12-31",
         "p": null
+      },
+      {
+        "d": "2027-01-01",
+        "p": null
       }
     ],
     "ddr5_16gbit": [
@@ -1515,6 +1527,10 @@
       },
       {
         "d": "2026-12-31",
+        "p": 5.0
+      },
+      {
+        "d": "2027-01-01",
         "p": 5.0
       }
     ],
@@ -1882,6 +1898,10 @@
       {
         "d": "2026-12-31",
         "p": null
+      },
+      {
+        "d": "2027-01-01",
+        "p": null
       }
     ],
     "ddr5_udimm_16gb": [
@@ -2247,6 +2267,10 @@
       },
       {
         "d": "2026-12-31",
+        "p": null
+      },
+      {
+        "d": "2027-01-01",
         "p": null
       }
     ],
@@ -2614,6 +2638,10 @@
       {
         "d": "2026-12-31",
         "p": null
+      },
+      {
+        "d": "2027-01-01",
+        "p": null
       }
     ],
     "ddr5_rdimm_64gb": [
@@ -2979,6 +3007,10 @@
       },
       {
         "d": "2026-12-31",
+        "p": null
+      },
+      {
+        "d": "2027-01-01",
         "p": null
       }
     ],
@@ -3346,6 +3378,10 @@
       {
         "d": "2026-12-31",
         "p": null
+      },
+      {
+        "d": "2027-01-01",
+        "p": null
       }
     ],
     "ddr5_8gbit_contract": [
@@ -3712,10 +3748,24 @@
       {
         "d": "2026-12-31",
         "p": null
+      },
+      {
+        "d": "2027-01-01",
+        "p": null
       }
     ]
   },
   "briefings_index": [
+    {
+      "date": "2027-01-01",
+      "title": "DDR早报 2027-01-01",
+      "summary": "爬虫版早报：采集到 1/8 个价格点，14 条行业动态。",
+      "watch_items": [
+        "Widespread Optical Communication Component Shortag",
+        "MLCC Contract Pricing Diverges in 1Q27 as Falling ",
+        "DRAM Contract Price Increases to Moderate in 1Q27;"
+      ]
+    },
     {
       "date": "2026-12-31",
       "title": "DDR早报 2026-12-31",
@@ -4628,6 +4678,90 @@
     }
   ],
   "news_index": [
+    {
+      "date": "2027-01-01",
+      "vendor": "Other",
+      "title": "Widespread Optical Communication Component Shortages Drive Up 1.6T Optical Transceiver Costs, Setting Stage for Price Hikes on Next-Generation Products, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261231-13382.html",
+      "importance": "medium"
+    },
+    {
+      "date": "2027-01-01",
+      "vendor": "Other",
+      "title": "MLCC Contract Pricing Diverges in 1Q27 as Falling Consumer-Grade Spot Prices Signal Downside Risks, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
+      "importance": "medium"
+    },
+    {
+      "date": "2027-01-01",
+      "vendor": "Other",
+      "title": "DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+      "importance": "medium"
+    },
+    {
+      "date": "2027-01-01",
+      "vendor": "Samsung",
+      "title": "Samsung Poised to Reclaim HBM Revenue Leadership in 2027 as Suppliers Expand Capacity and Accelerate Product Transitions, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
+      "importance": "low"
+    },
+    {
+      "date": "2027-01-01",
+      "vendor": "Other",
+      "title": "DDR4 16Gb 3200",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2027-01-01",
+      "vendor": "Other",
+      "title": "DDR4 8Gb 3200",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2027-01-01",
+      "vendor": "Other",
+      "title": "DDR5 24Gb Major",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2027-01-01",
+      "vendor": "Other",
+      "title": "DDR5 16Gb Major",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2027-01-01",
+      "vendor": "Other",
+      "title": "DDR5 16Gb eTT",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2027-01-01",
+      "vendor": "Other",
+      "title": "DDR5 RDIMM 32GB",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2027-01-01",
+      "vendor": "Other",
+      "title": "DDR5 RDIMM 64GB",
+      "url": null,
+      "importance": "low"
+    },
+    {
+      "date": "2027-01-01",
+      "vendor": "Other",
+      "title": "DDR5 RDIMM 96GB",
+      "url": null,
+      "importance": "low"
+    },
     {
       "date": "2026-12-31",
       "vendor": "Other",
